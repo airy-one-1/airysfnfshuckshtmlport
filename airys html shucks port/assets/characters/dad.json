@@ -1,0 +1,137 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-9,
+				10
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singLEFT-loop",
+			"indices": [
+				12,
+				13,
+				14,
+				15
+			],
+			"name": "Dad Sing Note LEFT"
+		},
+		{
+			"offsets": [
+				0,
+				27
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singRIGHT-loop",
+			"indices": [
+				15,
+				16,
+				17,
+				18
+			],
+			"name": "Dad Sing Note RIGHT"
+		},
+		{
+			"offsets": [
+				-6,
+				50
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singUP-loop",
+			"indices": [
+				56,
+				57,
+				58,
+				59
+			],
+			"name": "Dad Sing Note UP"
+		},
+		{
+			"anim": "singLEFT",
+			"name": "Left_detg instance",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				61,
+				87
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "Down_detg instance",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				72,
+				-163
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "Up_detg instance",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				184,
+				272
+			]
+		},
+		{
+			"anim": "idle-loop",
+			"name": "idle_detg instance",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "Right_Detg instance",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				71,
+				-13
+			]
+		},
+		{
+			"anim": "idle",
+			"name": "Detg_Idle instance",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				-3
+			]
+		}
+	],
+	"image": "characters/DADDY_DEAREST",
+	"scale": 0.9,
+	"sing_duration": 6.1,
+	"healthicon": "dad",
+	"position": [
+		-130,
+		60
+	],
+	"camera_position": [
+		10,
+		0
+	],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [
+		235,
+		115,
+		0
+	]
+}
